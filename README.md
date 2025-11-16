@@ -1,12 +1,31 @@
-**Local Multi-Agent RAG System (CPU-only)**
+# Local Multi-Agent RAG System (CPU-Only, No Cloud, No paid APIs)
 
-This project implements a fully local Retrieval-Augmented Generation pipeline using:
+A fully local Retrieval-Augmented Generation (RAG) system built to run **entirely on CPU** with **no GPU**, **no cloud**, and **no paid APIs** and better yet **no privacy issues**.  
+Designed as a modular, multi-agent architecture capable of parsing documents, generating embeddings, storing vectors, retrieving relevant context, and running LLM inference locally using quantized GGUF models.
 
-	1. Document Parser Agent
-	2. Embedding Agent
-	3. Vector Store Agent (FAISS)
-	4. Retriever Agent
-	5. LLM Reasoning Agent (GPT4All)
-	6. Orchestrator Agent
+This project demonstrates how modern LLM workflows can be made efficient even on **old laptops** with limited RAM.
 
-Everything runs **locally on CPU** using free open-source models.
+## What I Used
+### Models & AI Libraries
+**Sentence Transformers** (`all-MiniLM-L6-v2`) for CPU-friendly embeddings  
+**GPT4All** for running quantized GGUF LLMs locally  
+**Phi-2 (GGUF quantized model)** for reasoning and answering  
+**FAISS (CPU version)** for fast nearest-neighbor search  
+
+### Python & Data Processing
+**Python 3.9+**
+**PyPDF2** / **python-docx** for document parsing  
+**NumPy** for vector operations  
+**JSON** for saving metadata & embeddings  
+
+
+## Why I Built This
+I created this project to explore whether I could leverage LLMs and retrieval systems on my old laptop with **no GPU**, **8GB RAM**, and **zero cloud services**. (I did not want to pay a single penny).
+I wanted to learn how to build a RAG pipeline from scratch without relying on LangChain or external APIs ,still a work in progress and I ran out of time so was not able to build a UI for this, but worked nicely for me 
+
+
+
+
+
+
+

@@ -1,0 +1,6 @@
+pdfminer.six==20240521
+python-docx==0.8.11
+chardet==5.2.0
+fpdf==1.7.2
+nltk==3.9.0
+tqdm==4.66.1

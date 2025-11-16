@@ -1,0 +1,19 @@
+# Ignore model files
+data/model/*.gguf
+
+# Ignore FAISS index
+data/vectorstore/*.index
+data/vectorstore/*id_map.json
+
+# Ignore embeddings
+data/embeddings/*.npz
+
+# Ignore chunks
+data/chunks/*.json
+
+# Ignore jupyter checkpoints
+**/.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+*.pyc

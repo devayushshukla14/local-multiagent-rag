@@ -1,4 +1,4 @@
-# Local Multi-Agent RAG System (CPU-Only, No Cloud, No paid APIs)
+# Multi-Agent RAG Pipeline for Document Retrieval & Q/A (CPU-Only, No Cloud, No paid APIs)
 
 A fully local Retrieval-Augmented Generation (RAG) system built to run **entirely on CPU** with **no GPU**, **no cloud**, and **no paid APIs** and better yet **no privacy issues**.  
 Designed as a modular, multi-agent architecture capable of parsing documents, generating embeddings, storing vectors, retrieving relevant context, and running LLM inference locally using quantized GGUF models.
